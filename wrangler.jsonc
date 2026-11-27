@@ -1,0 +1,5 @@
+{
+  "name": "kripto-telegram",
+  "main": "telegram-worker.mjs",
+  "compatibility_date": "2025-01-01"
+}
